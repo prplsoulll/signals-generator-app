@@ -17,12 +17,12 @@
 
 ## Связанные репозитории
 Приложение использует библиотеку из репозитория
-https://github.com/blzxc/signals-core
+https://github.com/prplsoulll/signals-core.git
 
 Оба репозитория клонируются в один родительский каталог, рядом друг с другом, под своими именами:
 
 ```
-C:\talanov\
+C:\My\
 ├── signals-core\
 └── signals-generator-app\
 ```
